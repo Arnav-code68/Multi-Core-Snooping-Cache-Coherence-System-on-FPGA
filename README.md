@@ -38,10 +38,3 @@ A parameterized multi-core snooping cache-coherence hardware system designed fro
 
 ---
 
-## How to Submit Assignments
-
-1. **Fork** this repository to your personal GitHub account (click **Fork** at the top-right) and clone your fork:
-   ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/Multi-Core-Snooping-Cache-Coherence-System-on-FPGA.git
-   cd Multi-Core-Snooping-Cache-Coherence-System-on-FPGA
-   git remote add upstream [https://github.com/ElectronicsClub-IITK/Multi-Core-Snooping-Cache-Coherence-System-on-FPGA.git](https://github.com/ElectronicsClub-IITK/Multi-Core-Snooping-Cache-Coherence-System-on-FPGA.git)
