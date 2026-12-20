@@ -1,0 +1,60 @@
+#! /opt/homebrew/Cellar/icarus-verilog/13.0/bin/vvp
+:ivl_version "13.0 (stable)" "(v13_0)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "/opt/homebrew/Cellar/icarus-verilog/13.0/lib/ivl/system.vpi";
+:vpi_module "/opt/homebrew/Cellar/icarus-verilog/13.0/lib/ivl/vhdl_sys.vpi";
+:vpi_module "/opt/homebrew/Cellar/icarus-verilog/13.0/lib/ivl/vhdl_textio.vpi";
+:vpi_module "/opt/homebrew/Cellar/icarus-verilog/13.0/lib/ivl/v2005_math.vpi";
+:vpi_module "/opt/homebrew/Cellar/icarus-verilog/13.0/lib/ivl/va_math.vpi";
+:vpi_module "/opt/homebrew/Cellar/icarus-verilog/13.0/lib/ivl/v2009.vpi";
+S_0x1031144e0 .scope package, "$unit" "$unit" 2 1;
+ .timescale 0 0;
+S_0x103115140 .scope module, "tb_two_way_switch" "tb_two_way_switch" 3 2;
+ .timescale -9 -12;
+v0x103119900_0 .net "light", 0 0, L_0x103114760;  1 drivers
+v0x1031199a0_0 .var "sw1", 0 0;
+v0x103119a40_0 .var "sw2", 0 0;
+S_0x1031152c0 .scope module, "dut" "two_way_switch" 3 5, 4 1 0, S_0x103115140;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "sw1";
+    .port_info 1 /INPUT 1 "sw2";
+    .port_info 2 /OUTPUT 1 "light";
+L_0x103114760 .functor XOR 1, v0x1031199a0_0, v0x103119a40_0, C4<0>, C4<0>;
+v0x1031146c0_0 .net "light", 0 0, L_0x103114760;  alias, 1 drivers
+v0x1031197c0_0 .net "sw1", 0 0, v0x1031199a0_0;  1 drivers
+v0x103119860_0 .net "sw2", 0 0, v0x103119a40_0;  1 drivers
+    .scope S_0x103115140;
+T_0 ;
+    %vpi_call/w 3 7 "$dumpfile", "two_way_switch.vcd" {0 0 0};
+    %vpi_call/w 3 8 "$dumpvars", 32'sb00000000000000000000000000000000, S_0x103115140 {0 0 0};
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x1031199a0_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x103119a40_0, 0, 1;
+    %delay 10000, 0;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x1031199a0_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x103119a40_0, 0, 1;
+    %delay 10000, 0;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x1031199a0_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x103119a40_0, 0, 1;
+    %delay 10000, 0;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x1031199a0_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x103119a40_0, 0, 1;
+    %delay 10000, 0;
+    %vpi_call/w 3 13 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 5;
+    "N/A";
+    "<interactive>";
+    "-";
+    "tb_two_way_switch.v";
+    "two_way_switch.v";

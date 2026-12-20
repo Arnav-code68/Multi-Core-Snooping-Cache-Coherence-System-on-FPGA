@@ -1,0 +1,39 @@
+$date
+	Sun Dec 20 23:05:13 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_two_way_switch $end
+$var wire 1 ! light $end
+$var reg 1 " sw1 $end
+$var reg 1 # sw2 $end
+$scope module dut $end
+$var wire 1 ! light $end
+$var wire 1 " sw1 $end
+$var wire 1 # sw2 $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0#
+0"
+0!
+$end
+#10000
+1!
+1#
+#20000
+0!
+1"
+#30000
+1!
+0#
+#40000
